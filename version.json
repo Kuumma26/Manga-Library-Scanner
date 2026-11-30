@@ -1,8 +1,8 @@
 {
-  "version": "9.0.84",
-  "released_at": "2026-11-22",
-  "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.84",
-  "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.84/Manga.Library.Scanner.v9.0.84.exe",
+  "version": "9.0.85",
+  "released_at": "2026-12-01",
+  "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.85",
+  "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.85/Manga.Library.Scanner.v9.0.85.exe",
   "notices": [
     {
       "text": "Everything처럼 모든 정보를 즉시 실시간으로 갱신하는 방식은 NAS 이용 환경에서 잦은 접근 부담이 생길 수 있어, 충분히 테스트하며 단계적으로 적용할 예정입니다. 현재는 파일 추가/수정/삭제가 감지되면 잠시 후 변경분만 갱신할 수 있도록 알려주고, 스캔 버튼 클릭 시 변경된 부분만 우선 스캔하도록 개선해 두었습니다.",
@@ -40,9 +40,19 @@
     }
   ],
   "notes": [
-    "건강 진단에서 여러 항목을 선택하면 하단 상세란에 100개를 넘는 항목도 생략 없이 표시합니다."
+    "건강 진단 이름 정리에서 분할 화수(`07-1화`), 괄호 안 설명(`단행본 미수록`), 완결 뒤 부제·파일 식별자를 보존합니다. `(전18권)완`과 부·권 사이의 전각 구분자를 정리하고, 제목 끝의 세 자리 숫자는 인접 권번호가 없으면 권으로 단정하지 않습니다."
   ],
   "releases": [
+    {
+      "version": "9.0.85",
+      "released_at": "2026-12-01",
+      "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.85",
+      "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.85/Manga.Library.Scanner.v9.0.85.exe",
+      "notices": [],
+      "notes": [
+        "건강 진단 이름 정리에서 분할 화수(`07-1화`), 괄호 안 설명(`단행본 미수록`), 완결 뒤 부제·파일 식별자를 보존합니다. `(전18권)완`과 부·권 사이의 전각 구분자를 정리하고, 제목 끝의 세 자리 숫자는 인접 권번호가 없으면 권으로 단정하지 않습니다."
+      ]
+    },
     {
       "version": "9.0.84",
       "released_at": "2026-11-22",
@@ -99,16 +109,6 @@
         "연관 검색에서 권·화 번호 앞의 0만 다른 파일도 찾습니다. 제목순 페이지 이동에서는 같은 제목을 반복 정렬하지 않으며, 목록 검사 창의 X로 닫아도 남은 검사가 중단됩니다.",
         "스캔 결과 저장에 실패해도 목록과 검색은 같은 최신 결과를 표시합니다. 다음 변경분 갱신에서는 누락된 이전 변경까지 전체 목록에 저장합니다.",
         "시작 직후 목록 검사를 눌러도 첫 페이지만으로 미보유를 판정하지 않고, 전체 라이브러리를 불러온 뒤 검사합니다."
-      ]
-    },
-    {
-      "version": "9.0.79",
-      "released_at": "2026-11-14",
-      "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.79",
-      "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.79/Manga.Library.Scanner.v9.0.79.exe",
-      "notices": [],
-      "notes": [
-        "환경설정의 클립보드 검색 단축키 아래에서 검색 후 추가 동작을 선택할 수 있습니다. 한 작품만 찾으면 개별 분석을 열거나 통합 비교 왼쪽 또는 오른쪽에 추가하며, 두 동작을 함께 선택할 수도 있습니다. 모두 끄면 기존처럼 검색만 합니다."
       ]
     }
   ]

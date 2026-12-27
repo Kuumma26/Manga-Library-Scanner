@@ -1,8 +1,8 @@
 {
-  "version": "9.0.88",
-  "released_at": "2026-12-23",
-  "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.88",
-  "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.88/Manga.Library.Scanner.v9.0.88.exe",
+  "version": "9.0.89",
+  "released_at": "2026-12-27",
+  "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.89",
+  "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.89/Manga.Library.Scanner.v9.0.89.exe",
   "notices": [
     {
       "text": "Everything처럼 모든 정보를 즉시 실시간으로 갱신하는 방식은 NAS 이용 환경에서 잦은 접근 부담이 생길 수 있어, 충분히 테스트하며 단계적으로 적용할 예정입니다. 현재는 파일 추가/수정/삭제가 감지되면 잠시 후 변경분만 갱신할 수 있도록 알려주고, 스캔 버튼 클릭 시 변경된 부분만 우선 스캔하도록 개선해 두었습니다.",
@@ -40,10 +40,19 @@
     }
   ],
   "notes": [
-    "압축 파일 안의 이미지 이름 앞뒤에 공백이 있거나 경로에 역슬래시가 있어도 표지 미리보기가 표시되도록 수정했습니다.",
-    "PDF 표지를 미리 본 뒤 파일이 잠겨 이름을 바꾸거나 이동할 수 없던 문제를 수정했습니다."
+    "개별 분석과 표지 미리보기에서 7z를 지원합니다. 압축 파일 구조 정리에서 7z를 ZIP으로 변환하고, 공통 최상위 폴더가 하나면 한 단계 제거합니다. 기존 ZIP은 덮어쓰지 않으며 새 ZIP 검증 후 원본을 제거합니다."
   ],
   "releases": [
+    {
+      "version": "9.0.89",
+      "released_at": "2026-12-27",
+      "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.89",
+      "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.89/Manga.Library.Scanner.v9.0.89.exe",
+      "notices": [],
+      "notes": [
+        "개별 분석과 표지 미리보기에서 7z를 지원합니다. 압축 파일 구조 정리에서 7z를 ZIP으로 변환하고, 공통 최상위 폴더가 하나면 한 단계 제거합니다. 기존 ZIP은 덮어쓰지 않으며 새 ZIP 검증 후 원본을 제거합니다."
+      ]
+    },
     {
       "version": "9.0.88",
       "released_at": "2026-12-23",
@@ -94,17 +103,6 @@
       "notices": [],
       "notes": [
         "건강 진단에서 여러 항목을 선택하면 하단 상세란에 100개를 넘는 항목도 생략 없이 표시합니다."
-      ]
-    },
-    {
-      "version": "9.0.83",
-      "released_at": "2026-11-22",
-      "release_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/tag/v9.0.83",
-      "download_url": "https://github.com/Kuumma26/Manga-Library-Scanner/releases/download/v9.0.83/Manga.Library.Scanner.v9.0.83.exe",
-      "notices": [],
-      "notes": [
-        "메인창을 960px보다 좁게 줄일 수 있습니다. 공간이 부족하면 버튼이 아이콘으로 바뀌고 조작법은 전체 조작법에서 확인할 수 있습니다.",
-        "메인 목록에서 최대화한 창을 다시 줄여도 제목과 경로가 저장된 너비 비율에 맞춰 줄어듭니다. 목록 검사, 건강 진단, 이름 변경 미리보기, 압축 구조 정리도 긴 텍스트 열을 창·분할선에 맞추며 자동 조정값을 저장하지 않습니다."
       ]
     }
   ]
